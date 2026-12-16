@@ -22,7 +22,7 @@
 
 ## Файлы
 - [Отчёт (DOCX)](NGS_kollok/otchet_NGS_StepanichevaTP_3431.docx)
-- [Отчёт (PDF)](NGS_kollok/ОТЧЕТ О КУРСОВОЙ РАБОТЕ (4).pdf).
+- [Отчёт (PDF)](ОТЧЕТ%20О%20КУРСОВОЙ%20РАБОТЕ%20%284%29.pdf)
 - [MultiQC отчёт](NGS_kollok/MultiQS.html)
 - [Qualimap отчёт (архив)](NGS_kollok/qualimap_report.tar.gz)
 - [Вывод терминала / доказательства](NGS_kollok/evidence_final.txt)
