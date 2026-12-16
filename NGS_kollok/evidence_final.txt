@@ -1,0 +1,130 @@
+=== BAM quickcheck ===
+samtools: /home/tstepanicheva/.conda/envs/cyro/bin/../lib/libtinfow.so.6: no version information available (required by samtools)
+samtools: /home/tstepanicheva/.conda/envs/cyro/bin/../lib/libncursesw.so.6: no version information available (required by samtools)
+samtools: /home/tstepanicheva/.conda/envs/cyro/bin/../lib/libncursesw.so.6: no version information available (required by samtools)
+samtools: /home/tstepanicheva/.conda/envs/cyro/bin/../lib/libncursesw.so.6: no version information available (required by samtools)
+BAM OK
+=== BAM header (HD/RG) ===
+samtools: /home/tstepanicheva/.conda/envs/cyro/bin/../lib/libtinfow.so.6: no version information available (required by samtools)
+samtools: /home/tstepanicheva/.conda/envs/cyro/bin/../lib/libncursesw.so.6: no version information available (required by samtools)
+samtools: /home/tstepanicheva/.conda/envs/cyro/bin/../lib/libncursesw.so.6: no version information available (required by samtools)
+samtools: /home/tstepanicheva/.conda/envs/cyro/bin/../lib/libncursesw.so.6: no version information available (required by samtools)
+@HD	VN:1.0	SO:coordinate
+@RG	ID:J0002	SM:Taya01	LB:U0a	PL:ILLUMINA
+@RG	ID:J0001	SM:Taya01	LB:U0a	PL:ILLUMINA
+@RG	ID:J0003	SM:Taya01	LB:U0a	PL:ILLUMINA
+@RG	ID:J0004	SM:Taya01	LB:U0a	PL:ILLUMINA
+@RG	ID:J0005	SM:Taya01	LB:U0a	PL:ILLUMINA
+@RG	ID:J0006	SM:Taya01	LB:U0a	PL:ILLUMINA
+@RG	ID:J0007	SM:Taya01	LB:U0a	PL:ILLUMINA
+@RG	ID:J0008	SM:Taya01	LB:U0a	PL:ILLUMINA
+@RG	ID:J0010	SM:Taya01	LB:U0a	PL:ILLUMINA
+@RG	ID:J0009	SM:Taya01	LB:U0a	PL:ILLUMINA
+@RG	ID:J0011	SM:Taya01	LB:U0b	PL:ILLUMINA
+@RG	ID:J0012	SM:Taya01	LB:U0b	PL:ILLUMINA
+@RG	ID:J0013	SM:Taya01	LB:U0b	PL:ILLUMINA
+@RG	ID:J0014	SM:Taya01	LB:U0b	PL:ILLUMINA
+@RG	ID:J0015	SM:Taya01	LB:U0b	PL:ILLUMINA
+@RG	ID:J0016	SM:Taya01	LB:U0b	PL:ILLUMINA
+@RG	ID:J0017	SM:Taya01	LB:U0b	PL:ILLUMINA
+@RG	ID:J0018	SM:Taya01	LB:U0b	PL:ILLUMINA
+@RG	ID:J0020	SM:Taya01	LB:U0b	PL:ILLUMINA
+@RG	ID:J0019	SM:Taya01	LB:U0b	PL:ILLUMINA
+@RG	ID:J0021	SM:Taya01	LB:U0c	PL:ILLUMINA
+@RG	ID:J0022	SM:Taya01	LB:U0c	PL:ILLUMINA
+@RG	ID:J0023	SM:Taya01	LB:U0c	PL:ILLUMINA
+@RG	ID:J0024	SM:Taya01	LB:U0c	PL:ILLUMINA
+@RG	ID:J0026	SM:Taya01	LB:U0c	PL:ILLUMINA
+@RG	ID:J0025	SM:Taya01	LB:U0c	PL:ILLUMINA
+@RG	ID:J0027	SM:Taya01	LB:U0c	PL:ILLUMINA
+@RG	ID:J0028	SM:Taya01	LB:U0c	PL:ILLUMINA
+@RG	ID:J0030	SM:Taya01	LB:U0c	PL:ILLUMINA
+@RG	ID:J0029	SM:Taya01	LB:U0c	PL:ILLUMINA
+@RG	ID:J0032	SM:Taya01	LB:U0c	PL:ILLUMINA
+@RG	ID:J0031	SM:Taya01	LB:U0c	PL:ILLUMINA
+=== BAM flagstat ===
+samtools: /home/tstepanicheva/.conda/envs/cyro/bin/../lib/libtinfow.so.6: no version information available (required by samtools)
+samtools: /home/tstepanicheva/.conda/envs/cyro/bin/../lib/libncursesw.so.6: no version information available (required by samtools)
+samtools: /home/tstepanicheva/.conda/envs/cyro/bin/../lib/libncursesw.so.6: no version information available (required by samtools)
+samtools: /home/tstepanicheva/.conda/envs/cyro/bin/../lib/libncursesw.so.6: no version information available (required by samtools)
+239072697 + 0 in total (QC-passed reads + QC-failed reads)
+215912577 + 0 primary
+23160120 + 0 secondary
+0 + 0 supplementary
+0 + 0 duplicates
+0 + 0 primary duplicates
+239072697 + 0 mapped (100.00% : N/A)
+215912577 + 0 primary mapped (100.00% : N/A)
+209751206 + 0 paired in sequencing
+104875603 + 0 read1
+104875603 + 0 read2
+203943756 + 0 properly paired (97.23% : N/A)
+209751206 + 0 with itself and mate mapped
+0 + 0 singletons (0.00% : N/A)
+1796126 + 0 with mate mapped to a different chr
+993742 + 0 with mate mapped to a different chr (mapQ>=5)
+=== BAM idxstats head/tail ===
+samtools: /home/tstepanicheva/.conda/envs/cyro/bin/../lib/libtinfow.so.6: no version information available (required by samtools)
+samtools: /home/tstepanicheva/.conda/envs/cyro/bin/../lib/libncursesw.so.6: no version information available (required by samtools)
+samtools: /home/tstepanicheva/.conda/envs/cyro/bin/../lib/libncursesw.so.6: no version information available (required by samtools)
+samtools: /home/tstepanicheva/.conda/envs/cyro/bin/../lib/libncursesw.so.6: no version information available (required by samtools)
+NC_000001.11	248956422	19563418	0
+NT_187361.1	175055	20443	0
+NT_187362.1	32032	3021	0
+NT_187363.1	127682	10713	0
+NT_187364.1	66860	136274	0
+samtools: /home/tstepanicheva/.conda/envs/cyro/bin/../lib/libtinfow.so.6: no version information available (required by samtools)
+samtools: /home/tstepanicheva/.conda/envs/cyro/bin/../lib/libncursesw.so.6: no version information available (required by samtools)
+samtools: /home/tstepanicheva/.conda/envs/cyro/bin/../lib/libncursesw.so.6: no version information available (required by samtools)
+samtools: /home/tstepanicheva/.conda/envs/cyro/bin/../lib/libncursesw.so.6: no version information available (required by samtools)
+NT_187686.1	215732	2080	0
+NT_187687.1	170537	1227	0
+NT_113949.2	177381	2406	0
+NC_012920.1	16569	462602	0
+*	0	0	0
+=== VCF soft ===
+[W::bcf_hdr_check_sanity] GQ should be declared as Type=Integer
+4135485
+[W::bcf_hdr_check_sanity] GQ should be declared as Type=Integer
+[W::bcf_calc_ac] Incorrect number of AC fields at chr1:248752514. (This message is printed only once.)
+
+SN	0	number of samples:	1
+SN	0	number of records:	4135485
+SN	0	number of no-ALTs:	82
+SN	0	number of SNPs:	3498659
+SN	0	number of MNPs:	75682
+SN	0	number of indels:	528184
+SN	0	number of others:	32878
+SN	0	number of multiallelic sites:	0
+SN	0	number of multiallelic SNP sites:	0
+=== VCF PASS/final ===
+[W::bcf_hdr_check_sanity] GQ should be declared as Type=Integer
+1698250
+[W::bcf_hdr_check_sanity] GQ should be declared as Type=Integer
+[W::bcf_calc_ac] Incorrect number of AC fields at chr2:20953875. (This message is printed only once.)
+
+SN	0	number of samples:	1
+SN	0	number of records:	1698250
+SN	0	number of no-ALTs:	44
+SN	0	number of SNPs:	1533525
+SN	0	number of MNPs:	24943
+SN	0	number of indels:	133164
+SN	0	number of others:	6574
+SN	0	number of multiallelic sites:	0
+SN	0	number of multiallelic SNP sites:	0
+=== GIAB final_results_bed ===
+This file was produced by vcfisec.
+The command line was:	bcftools isec  -c none -p final_results_bed -R HG001_GRCh38_1_22_v4.2.1_benchmark.bed variants_filtered_soft.vcf.gz giab_norm.vcf.gz
+
+Using the following file names:
+final_results_bed/0000.vcf	for records private to	variants_filtered_soft.vcf.gz
+final_results_bed/0001.vcf	for records private to	giab_norm.vcf.gz
+final_results_bed/0002.vcf	for records from variants_filtered_soft.vcf.gz shared by both	variants_filtered_soft.vcf.gz giab_norm.vcf.gz
+final_results_bed/0003.vcf	for records from giab_norm.vcf.gz shared by both	variants_filtered_soft.vcf.gz giab_norm.vcf.gz
+final_results_bed/0000.vcf: 81061
+final_results_bed/0001.vcf: 504186
+final_results_bed/0002.vcf: 3247496
+final_results_bed/0003.vcf: 3247496
+=== GIAB metrics ===
+TP=3247496 FP=81061 FN=504186
+Precision=97.56% Recall=86.56% F1=91.73%
