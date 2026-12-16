@@ -21,7 +21,7 @@
 - **Precision = 97.56%, Recall = 86.56%, F1 = 91.73%**
 
 ## Файлы
-- Отчёт- otchet_NGS_StepanichevaTP_3431.docx
-- MultiQC отчёт - multiqc_report.html
-- Qualimap отчёт - qualimap_report
-- вывод терминала - `evidence.txt`
+- [Отчёт (DOCX)](otchet_NGS_StepanichevaTP_3431.docx)
+- [MultiQC отчёт](MultiQS.html)
+- [Qualimap отчёт (архив)](qualimap_report.tar.gz)
+- [Вывод терминала / доказательства](evidence_final.txt)
